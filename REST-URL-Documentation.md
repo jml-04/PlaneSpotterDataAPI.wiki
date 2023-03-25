@@ -1,10 +1,10 @@
 <br>Welcome to the PlaneSpotterDataAPI wiki for the REST controllers.
 <br>{...} are path variables
 <br>
+<br>
 <br>                 REQUEST PATH -> (REQUEST BODY) -> RESPONSE
 <br>Upload:  
 <br>                /data/api/upload/frames -> (JSON Frame array) -> OK
-<br>
 <br>Download:
 <br>                 /data/api/download/all -> (-) -> JSON Frame array
 <br>                /data/api/download/count -> (-) -> JSON Integer object
