@@ -1,17 +1,17 @@
-Welcome to the PlaneSpotterDataAPI wiki for the REST controllers.
-{...} are path variables
-
-                  REQUEST PATH                                                   REQUEST BODY                            RESPONSE
-Upload:  
-                  /data/api/upload/frames                                        JSON Frame array                        OK
-
-Download:
-                  /data/api/download/all                                          -                                       JSON Frame array
-                  /data/api/download/count                                        -                                       JSON Integer object
-                  /data/api/download/id={id}                                      -                                       JSON Frame object
-                  /data/api/download/between/target={target}&min={min}&max={max}  -                                       JSON Frame array
-                  /data/api/download/area/{latTopLeft}&{latBottomRight}
-                                          &{lonTopLeft}&{lonBottomRight}          -                                       JSON Frame array
-                  /data/api/download/icao/icao={icao}                             -                                       JSON Frame array
-                  /data/api/download/callsign/callsign={callsign}                 -                                       JSON Frame array
+<br>Welcome to the PlaneSpotterDataAPI wiki for the REST controllers.
+<br>{...} are path variables
+<br>
+ <br>                 REQUEST PATH                                                   REQUEST BODY                            RESPONSE
+<br>Upload:  
+  <br>                /data/api/upload/frames                                        JSON Frame array                        OK
+<br>
+<br>Download:
+ <br>                 /data/api/download/all                                          -                                       JSON Frame array
+  <br>                /data/api/download/count                                        -                                       JSON Integer object
+  <br>                /data/api/download/id={id}                                      -                                       JSON Frame object
+   <br>               /data/api/download/between/target={target}&min={min}&max={max}  -                                       JSON Frame array
+   <br>               /data/api/download/area/{latTopLeft}&{latBottomRight}
+     <br>                                     &{lonTopLeft}&{lonBottomRight}          -                                       JSON Frame array
+    <br>              /data/api/download/icao/icao={icao}                             -                                       JSON Frame array
+    <br>              /data/api/download/callsign/callsign={callsign}                 -                                       JSON Frame array
  
